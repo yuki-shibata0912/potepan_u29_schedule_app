@@ -1,0 +1,8 @@
+<h1>予定詳細</h1>
+
+<p>タイトル：<%= @schedule.title %></p>
+<p>開始日：<%= @schedule.start_date.to_date.strftime("%Y/%m/%d") %><br></p>
+<p>終了日：<%= @schedule.end_date.to_date.strftime("%Y/%m/%d") %><br></p>
+<p>メモ：<%= @schedule.memo %></p>
+
+<%= link_to "一覧に戻る", schedules_path %>
