@@ -21,4 +21,5 @@ Things you may want to cover:
 
 * Deployment instructions
 
-* ...
+* ## 再提出対応
+PR再提出のため、ブランチを切り直しています。
